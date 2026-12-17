@@ -1,0 +1,35 @@
+PW1–PW2 sample execution
+
+-------- USER INPUTS --------
+Enter the sample number: 3
+
+------- SAMPLE 1 -------
+Enter the voltage: 18
+Enter the current: 2
+Enter the duration: 3
+Enter the temperature: 25
+
+------- SAMPLE 2 -------
+Enter the voltage: 18
+Enter the current: 2
+Enter the duration: 3
+Enter the temperature: 65
+
+------- SAMPLE 3 -------
+Enter the voltage: 8
+Enter the current: 2
+Enter the duration: 3
+Enter the temperature: 30
+
+Enter your choice: 1
+The power is: 16.00 W
+Enter your choice: 2
+The energy is: 48.00 Wh
+Enter your choice: 3
+The voltage is normal.
+The temperature is normal.
+The current is normal.
+The duration is normal.
+THE SYSTEM IS STABLE.
+Enter your choice: 0
+------ EXITING ------

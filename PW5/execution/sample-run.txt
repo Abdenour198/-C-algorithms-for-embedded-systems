@@ -1,0 +1,28 @@
+PW5 sample execution (representative values from the report)
+
+Original voltage measurements:
+18.5 19.2 17.8 20.1 18.5 18.9 21.0 16.5 19.5
+
+Linear search target: 2121
+Voltage not found.
+Number of comparisons: 9
+
+Sorting algorithm: Bubble Sort
+Sorted measurements:
+16.5 17.8 18.5 18.5 18.9 19.2 19.5 20.1 21.0
+Number of comparisons: 36
+
+Binary search target: 19.2
+Voltage found at position: 5
+Number of comparisons: 3
+
+Function pointer search: Binary Search, target 18.5
+Voltage found at position: 2
+Number of comparisons: 3
+
+GCD/LCM inputs: 23 and 1312
+GCD = 1
+LCM = 30176
+
+Fast exponentiation: base 4, exponent 5
+4^5 = 1024

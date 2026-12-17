@@ -1,0 +1,10 @@
+PW6 sample execution summary
+
+Initial text record input: temperature=25.5, voltage=18.2, current=2.1
+Saved successfully in measurements.txt.
+
+The program reads the sample sensor_data.txt matrix, then collects five measurement records and writes temperature, voltage, current, and calculated power rows to PV_data.txt. It reads those values back and displays the table. Finally, it collects two more records and writes them in binary format to PV_data.bin.
+
+Expected completion message:
+Two records saved successfully in PV_data.bin.
+===== PROGRAM EXECUTED SUCCESSFULLY =====

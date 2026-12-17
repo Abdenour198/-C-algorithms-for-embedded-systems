@@ -1,0 +1,17 @@
+PW4 sample execution
+
+Exercise 1 input names: ADC, LM35, DHT11, ESP32, MQ135
+Search: ESP32
+Result: Device found at position 4.
+Character counts: ADC=3, LM35=4, DHT11=5, ESP32=5, MQ135=5.
+
+Exercises 2–3: one ADC configuration and three dynamically allocated device configurations are entered and displayed. The dynamic array is then released.
+
+Exercise 4 linked-list demonstration:
+- Add device IDs 10 (ADC), 11 (LM35), and 12 (ESP32).
+- Display order: 12, 11, 10 (new nodes are inserted at the head).
+- Search ID 11: found.
+- Modify ID 10: change voltage to 3.3 V, frequency to 2000 Hz, and communication to GPIO pin 5.
+- Delete ID 11: successful.
+- Display remaining IDs: 12 and 10.
+- Exit: all remaining linked-list memory released.

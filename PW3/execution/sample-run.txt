@@ -1,0 +1,23 @@
+PW3 sample execution (input samples: 10, 12, 14, 16, 18)
+
+========== ORIGINAL SIGNAL ==========
+Signal samples:
+x1 = 10.00
+x2 = 12.00
+x3 = 14.00
+x4 = 16.00
+x5 = 18.00
+
+========== SIGNAL CHARACTERISTICS ==========
+Mean value = 14.00
+RMS value = 14.28
+Minimum value = 10.00
+Maximum value = 18.00
+Peak-to-peak amplitude = 8.00
+
+========== FILTERED SIGNAL ==========
+y1 = 11.00
+y2 = 12.00
+y3 = 14.00
+y4 = 16.00
+y5 = 17.00
